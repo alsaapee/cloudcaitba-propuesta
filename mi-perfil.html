@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mi perfil — CLOUDCAITBA</title>
+  <meta name="robots" content="noindex">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/main.css">
+  <link rel="stylesheet" href="assets/css/app.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%230a2240'/%3E%3Cpath d='M12 5.5l5.5 2.6v3.4c0 3.4-2.3 5.9-5.5 7-3.2-1.1-5.5-3.6-5.5-7V8.1L12 5.5z' fill='none' stroke='white' stroke-width='1.7' stroke-linejoin='round'/%3E%3Cpath d='M9.7 12.2l1.7 1.7 3-3.2' fill='none' stroke='white' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+</head>
+<body class="app-body" data-page="mi-perfil">
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <!-- ============ CABECERA (menús generados por app-shell.js) ============ -->
+  <header class="app-header">
+    <div class="inner">
+      <a class="brand" href="accesos.html" aria-label="CLOUDCAITBA — Panel">
+        <span class="brand-mark" aria-hidden="true">
+          <svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3.2v4.4c0 4.3-2.9 7.6-7 9-4.1-1.4-7-4.7-7-9V6.2L12 3z"/><path d="M9.3 11.8l2 2 3.4-3.6"/></svg>
+        </span>
+        CLOUDCAITBA
+      </a>
+      <span class="client-name">CLUB TENIS BADALONA</span>
+      <div id="app-header-nav"></div>
+      <noscript><span style="color: #c3d2e6; font-size: 14px;">Active JavaScript para usar el panel.</span></noscript>
+    </div>
+  </header>
+
+  <!-- ============ CONTENIDO ============ -->
+  <main class="app-main" id="contenido">
+
+    <div class="page-title-row">
+      <h1>Mi perfil</h1>
+      <span class="breadcrumb">Mis datos <span aria-hidden="true">›</span> <strong>Mi perfil</strong></span>
+    </div>
+
+    <!-- Sidebar (árbol generado por app-shell.js) -->
+    <aside class="sidebar-card" id="app-sidebar" aria-label="Accesos de la instalación"></aside>
+
+    <!-- Columna principal -->
+    <div class="main-col">
+      <section class="page-card" aria-label="Datos personales" style="margin-bottom: 20px;">
+        <div class="page-card-head">
+          <h2>Datos personales</h2>
+        </div>
+        <div class="page-card-body">
+          <div class="ficha-grid">
+          <div class="field">
+            <label for="f-empresa">Empresa</label>
+            <input class="input" type="text" id="f-empresa" value="CLUB TENIS BADALONA" readonly>
+          </div>
+          <div class="field">
+            <label for="f-nombre">Nombre</label>
+            <input class="input" type="text" id="f-nombre" value="Demo_samuel" readonly>
+          </div>
+          <div class="field full">
+            <label for="f-email">Email</label>
+            <input class="input" type="email" id="f-email" value="usuario@ejemplo.demo" readonly>
+          </div>
+          </div>
+          <p class="hint">Para modificar estos datos, contacte con la persona administradora de su instalación.</p>
+        </div>
+      </section>
+
+      <section class="page-card" aria-label="Cambiar contraseña">
+        <div class="page-card-head">
+          <h2>Cambiar la contraseña</h2>
+        </div>
+        <div class="page-card-body">
+          <div class="ficha-grid">
+          <div class="field full">
+            <label for="f-usuario">Usuario</label>
+            <input class="input" type="text" id="f-usuario" value="Demo_samuel" readonly>
+          </div>
+          <div class="field">
+            <label for="perfil-pass">Contraseña nueva <span aria-hidden="true" class="req">*</span></label>
+            <input class="input" type="password" id="perfil-pass" value="">
+            <p class="hint">Mínimo 8 caracteres, con letras y números.</p>
+          </div>
+          <div class="field">
+            <label for="perfil-pass2">Confirmar contraseña <span aria-hidden="true" class="req">*</span></label>
+            <input class="input" type="password" id="perfil-pass2" value="">
+          </div>
+          </div>
+          <p class="hint">Los campos con <span class="req" aria-hidden="true">*</span> son obligatorios.</p>
+          <div class="report-actions">
+            <button class="crud-btn primary" type="button" data-demo="El cambio de contraseña se aplica en la aplicación real."><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Guardar cambios</button>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <script src="assets/js/app-shell.js"></script>
+</body>
+</html>

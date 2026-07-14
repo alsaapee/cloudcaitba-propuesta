@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Horarios — CLOUDCAITBA</title>
+  <meta name="robots" content="noindex">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/main.css">
+  <link rel="stylesheet" href="assets/css/app.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%230a2240'/%3E%3Cpath d='M12 5.5l5.5 2.6v3.4c0 3.4-2.3 5.9-5.5 7-3.2-1.1-5.5-3.6-5.5-7V8.1L12 5.5z' fill='none' stroke='white' stroke-width='1.7' stroke-linejoin='round'/%3E%3Cpath d='M9.7 12.2l1.7 1.7 3-3.2' fill='none' stroke='white' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+</head>
+<body class="app-body" data-page="horarios">
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <!-- ============ CABECERA (menús generados por app-shell.js) ============ -->
+  <header class="app-header">
+    <div class="inner">
+      <a class="brand" href="accesos.html" aria-label="CLOUDCAITBA — Panel">
+        <span class="brand-mark" aria-hidden="true">
+          <svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3.2v4.4c0 4.3-2.9 7.6-7 9-4.1-1.4-7-4.7-7-9V6.2L12 3z"/><path d="M9.3 11.8l2 2 3.4-3.6"/></svg>
+        </span>
+        CLOUDCAITBA
+      </a>
+      <span class="client-name">CLUB TENIS BADALONA</span>
+      <div id="app-header-nav"></div>
+      <noscript><span style="color: #c3d2e6; font-size: 14px;">Active JavaScript para usar el panel.</span></noscript>
+    </div>
+  </header>
+
+  <!-- ============ CONTENIDO ============ -->
+  <main class="app-main" id="contenido">
+
+    <div class="page-title-row">
+      <h1>Horarios</h1>
+      <span class="breadcrumb">Accesos <span aria-hidden="true">›</span> <strong>Horarios</strong></span>
+    </div>
+
+    <!-- Sidebar (árbol generado por app-shell.js) -->
+    <aside class="sidebar-card" id="app-sidebar" aria-label="Accesos de la instalación"></aside>
+
+    <!-- Columna principal -->
+    <div class="main-col">
+      <section class="page-card" data-tabs aria-label="Ficha y tabla">
+        <div class="tabs" role="tablist" aria-label="Vista">
+          <button role="tab" type="button" id="hor-tab-ficha" aria-controls="hor-panel-ficha" aria-selected="true">Ficha</button>
+          <button role="tab" type="button" id="hor-tab-tabla" aria-controls="hor-panel-tabla" aria-selected="false">Tabla</button>
+        </div>
+        <div id="hor-panel-ficha" role="tabpanel" aria-labelledby="hor-tab-ficha">
+        <div class="crud-bar">
+          <div class="crud-group" role="group" aria-label="Navegar entre registros">
+            <button class="crud-btn icon-only" type="button" data-demo="Navegación entre registros: funciona con los datos de la aplicación real." aria-label="Primer registro"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m11 17-5-5 5-5M18 17l-5-5 5-5"/></svg></button>
+            <button class="crud-btn icon-only" type="button" data-demo="Navegación entre registros: funciona con los datos de la aplicación real." aria-label="Registro anterior"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg></button>
+            <button class="crud-btn icon-only" type="button" data-demo="Navegación entre registros: funciona con los datos de la aplicación real." aria-label="Registro siguiente"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg></button>
+            <button class="crud-btn icon-only" type="button" data-demo="Navegación entre registros: funciona con los datos de la aplicación real." aria-label="Último registro"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m13 17 5-5-5-5M6 17l5-5-5-5"/></svg></button>
+          </div>
+          <button class="crud-btn primary" type="button" data-demo="Crear un registro nuevo: disponible en la aplicación real."><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg> Nuevo</button>
+          <button class="crud-btn" type="button" data-demo="Edición de la ficha: disponible en la aplicación real."><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 3a2.85 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5Z"/></svg> Editar</button>
+          <button class="crud-btn" type="button" disabled title="Se activa al editar"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Grabar</button>
+          <button class="crud-btn" type="button" disabled title="Se activa al editar"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg> Cancelar</button>
+          <button class="crud-btn danger" type="button" data-demo="Borrado de registros: disponible en la aplicación real."><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6"/></svg> Borrar</button>
+          <button class="crud-btn" type="button" data-demo="Búsqueda de registros: disponible en la aplicación real."><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg> Buscar</button>
+          <button class="crud-btn" type="button" data-demo="Impresión de la ficha: disponible en la aplicación real."><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9V2h12v7"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><path d="M6 14h12v8H6z"/></svg> Imprimir</button>
+          <span class="crud-count">Registro <strong>1 de 1</strong></span>
+        </div>
+        <div class="page-card-body">
+          <div class="ficha-grid">
+          <div class="field">
+            <label for="f-codigo">Código</label>
+            <input class="input" type="text" id="f-codigo" value="18" readonly>
+          </div>
+          <div class="field">
+            <label for="f-nombre">Nombre <span aria-hidden="true" class="req">*</span></label>
+            <input class="input" type="text" id="f-nombre" value="HORARIO VERANO">
+          </div>
+          </div>
+          <p class="hint" style="margin: 6px 0 12px;">Hasta 4 franjas horarias por horario. Marque los días de la semana en los que aplica cada franja.</p>
+          <div class="feed-scroll">
+            <table class="data-table" style="max-width: 900px;">
+              <thead><tr><th>Franja</th><th>Hora desde</th><th>Hora hasta</th><th style="width: 42px; text-align: center;">L</th><th style="width: 42px; text-align: center;">M</th><th style="width: 42px; text-align: center;">X</th><th style="width: 42px; text-align: center;">J</th><th style="width: 42px; text-align: center;">V</th><th style="width: 42px; text-align: center;">S</th><th style="width: 42px; text-align: center;">D</th></tr></thead>
+              <tbody>
+                <tr>
+                  <td><strong>Franja 1</strong></td>
+                  <td><input class="input" type="time" value="07:00" aria-label="Franja 1: hora desde"></td>
+                  <td><input class="input" type="time" value="14:00" aria-label="Franja 1: hora hasta"></td>
+                  <td style="text-align: center;"><input type="checkbox" aria-label="Franja 1, día lunes" checked></td><td style="text-align: center;"><input type="checkbox" aria-label="Franja 1, día martes" checked></td><td style="text-align: center;"><input type="checkbox" aria-label="Franja 1, día miércoles" checked></td><td style="text-align: center;"><input type="checkbox" aria-label="Franja 1, día jueves" checked></td><td style="text-align: center;"><input type="checkbox" aria-label="Franja 1, día viernes" checked></td><td style="text-align: center;"><input type="checkbox" aria-label="Franja 1, día sábado"></td><td style="text-align: center;"><input type="checkbox" aria-label="Franja 1, día domingo"></td>
+                </tr>
+                <tr>
+                  <td><strong>Franja 2</strong></td>
+                  <td><input class="input" type="time" value="16:00" aria-label="Franja 2: hora desde"></td>
+                  <td><input class="input" type="time" value="22:00" aria-label="Franja 2: hora hasta"></td>
+                  <td style="text-align: center;"><input type="checkbox" aria-label="Franja 2, día lunes" checked></td><td style="text-align: center;"><input type="checkbox" aria-label="Franja 2, día martes" checked></td><td style="text-align: center;"><input type="checkbox" aria-label="Franja 2, día miércoles" checked></td><td style="text-align: center;"><input type="checkbox" aria-label="Franja 2, día jueves" checked></td><td style="text-align: center;"><input type="checkbox" aria-label="Franja 2, día viernes" checked></td><td style="text-align: center;"><input type="checkbox" aria-label="Franja 2, día sábado"></td><td style="text-align: center;"><input type="checkbox" aria-label="Franja 2, día domingo"></td>
+                </tr>
+                <tr>
+                  <td><strong>Franja 3</strong></td>
+                  <td><input class="input" type="time" value="09:00" aria-label="Franja 3: hora desde"></td>
+                  <td><input class="input" type="time" value="21:00" aria-label="Franja 3: hora hasta"></td>
+                  <td style="text-align: center;"><input type="checkbox" aria-label="Franja 3, día lunes"></td><td style="text-align: center;"><input type="checkbox" aria-label="Franja 3, día martes"></td><td style="text-align: center;"><input type="checkbox" aria-label="Franja 3, día miércoles"></td><td style="text-align: center;"><input type="checkbox" aria-label="Franja 3, día jueves"></td><td style="text-align: center;"><input type="checkbox" aria-label="Franja 3, día viernes"></td><td style="text-align: center;"><input type="checkbox" aria-label="Franja 3, día sábado" checked></td><td style="text-align: center;"><input type="checkbox" aria-label="Franja 3, día domingo" checked></td>
+                </tr>
+                <tr>
+                  <td><strong>Franja 4</strong></td>
+                  <td><input class="input" type="time" value="" aria-label="Franja 4: hora desde"></td>
+                  <td><input class="input" type="time" value="" aria-label="Franja 4: hora hasta"></td>
+                  <td style="text-align: center;"><input type="checkbox" aria-label="Franja 4, día lunes"></td><td style="text-align: center;"><input type="checkbox" aria-label="Franja 4, día martes"></td><td style="text-align: center;"><input type="checkbox" aria-label="Franja 4, día miércoles"></td><td style="text-align: center;"><input type="checkbox" aria-label="Franja 4, día jueves"></td><td style="text-align: center;"><input type="checkbox" aria-label="Franja 4, día viernes"></td><td style="text-align: center;"><input type="checkbox" aria-label="Franja 4, día sábado"></td><td style="text-align: center;"><input type="checkbox" aria-label="Franja 4, día domingo"></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        </div>
+        <div id="hor-panel-tabla" role="tabpanel" aria-labelledby="hor-tab-tabla" hidden>
+          <div class="feed-filters" style="border-bottom: 1px solid var(--gray-100);">
+            <select class="select" aria-label="Filtro rápido"><option>Todos</option><option>Solo activos</option><option>Solo inactivos</option></select>
+            <button class="crud-btn" type="button" data-demo="El filtrado consulta los datos de la aplicación real."><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"/></svg> Filtrar</button>
+            <button class="crud-btn" type="button" data-demo="Impresión del listado: disponible en la aplicación real."><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9V2h12v7"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><path d="M6 14h12v8H6z"/></svg> Imprimir</button>
+            <button class="crud-btn" type="button" data-demo="Exportación a Excel: disponible en la aplicación real."><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg> Excel</button>
+            <button class="crud-btn" type="button" data-demo="Configuración de columnas visibles: disponible en la aplicación real."><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 1v3M12 20v3M4.22 4.22l2.12 2.12M17.66 17.66l2.12 2.12M1 12h3M20 12h3M4.22 19.78l2.12-2.12M17.66 6.34l2.12-2.12"/></svg> Configurar</button>
+          </div>
+          <div class="feed-scroll">
+            <table class="data-table">
+              <thead><tr><th>Código</th><th>Nombre</th><th>Franjas activas</th></tr></thead>
+              <tbody>
+                <tr><td class="mono">18</td><td><strong>HORARIO VERANO</strong></td><td>3</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <script src="assets/js/app-shell.js"></script>
+</body>
+</html>

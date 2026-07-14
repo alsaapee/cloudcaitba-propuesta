@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Recuperar contraseña — CLOUDCAITBA</title>
+  <meta name="description" content="Recupere el acceso a su cuenta de CLOUDCAITBA: le enviaremos un correo con los pasos para regenerar su contraseña.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/main.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%230a2240'/%3E%3Cpath d='M12 5.5l5.5 2.6v3.4c0 3.4-2.3 5.9-5.5 7-3.2-1.1-5.5-3.6-5.5-7V8.1L12 5.5z' fill='none' stroke='white' stroke-width='1.7' stroke-linejoin='round'/%3E%3Cpath d='M9.7 12.2l1.7 1.7 3-3.2' fill='none' stroke='white' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+</head>
+<body class="auth-body">
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <!-- ============ NAVEGACIÓN ============ -->
+  <header class="site-nav">
+    <div class="container">
+      <a class="brand" href="index.html" aria-label="CLOUDCAITBA — Inicio">
+        <span class="brand-mark" aria-hidden="true">
+          <svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3.2v4.4c0 4.3-2.9 7.6-7 9-4.1-1.4-7-4.7-7-9V6.2L12 3z"/><path d="M9.3 11.8l2 2 3.4-3.6"/></svg>
+        </span>
+        CLOUDCAITBA
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="Menú" aria-expanded="false" aria-controls="menu-principal">
+        <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+
+      <nav aria-label="Menú principal">
+      <ul class="nav-links" id="menu-principal">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+        <li><a href="login.html">Iniciar sesión</a></li>
+      </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="auth-main" id="contenido">
+    <div class="card auth-single">
+      <div class="card-pad">
+        <span class="auth-single-ico" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+        </span>
+        <h1 class="card-title">Recuperar contraseña</h1>
+        <p class="card-sub">
+          Introduzca el nombre de usuario de su cuenta y le enviaremos un
+          correo con los pasos para regenerar la contraseña.
+        </p>
+
+        <!-- Estado de éxito persistente (se muestra tras enviar) -->
+        <div class="form-success" id="form-exito" tabindex="-1" role="status">
+          <span class="ico">
+            <svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+          </span>
+          <h3>Revise su correo</h3>
+          <p>Si el usuario existe, en unos minutos recibirá un correo con los pasos para regenerar su contraseña. Revise también la carpeta de correo no deseado.</p>
+          <a class="btn btn-outline" href="login.html">Volver a iniciar sesión</a>
+        </div>
+
+        <form id="form-recuperar" novalidate>
+          <div class="field">
+            <label for="r-usuario">Usuario</label>
+            <div class="input-icon">
+              <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+              <input class="input" type="text" id="r-usuario" name="usuario" autocomplete="username" required>
+            </div>
+            <p class="error-msg">Indique su nombre de usuario.</p>
+            <p class="hint">Es el mismo usuario con el que inicia sesión en la plataforma.</p>
+          </div>
+
+          <button class="btn btn-primary btn-lg btn-block" type="submit">
+            Enviar instrucciones
+          </button>
+        </form>
+
+        <div class="auth-links">
+          <a href="login.html">← Volver a iniciar sesión</a>
+        </div>
+
+        <div class="auth-help">
+          ¿No recuerda su usuario? Escriba a
+          <a href="mailto:sat@caitba.com">sat@caitba.com</a> indicando el
+          nombre de su instalación.
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- ============ PIE SIMPLE ============ -->
+  <footer class="site-footer site-footer--compact">
+    <div class="container">
+      <div class="footer-bottom">
+        <span>© 2026 CAITBA · <a href="mailto:sat@caitba.com">sat@caitba.com</a></span>
+        <span class="footer-links">
+          <a href="#">Aviso legal</a>
+          <a href="#">Privacidad</a>
+          <span>ver 1.28.13</span>
+        </span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/site.js"></script>
+</body>
+</html>

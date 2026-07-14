@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Calendario de festivos — CLOUDCAITBA</title>
+  <meta name="robots" content="noindex">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/main.css">
+  <link rel="stylesheet" href="assets/css/app.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%230a2240'/%3E%3Cpath d='M12 5.5l5.5 2.6v3.4c0 3.4-2.3 5.9-5.5 7-3.2-1.1-5.5-3.6-5.5-7V8.1L12 5.5z' fill='none' stroke='white' stroke-width='1.7' stroke-linejoin='round'/%3E%3Cpath d='M9.7 12.2l1.7 1.7 3-3.2' fill='none' stroke='white' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+</head>
+<body class="app-body" data-page="festivos">
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <!-- ============ CABECERA (menús generados por app-shell.js) ============ -->
+  <header class="app-header">
+    <div class="inner">
+      <a class="brand" href="accesos.html" aria-label="CLOUDCAITBA — Panel">
+        <span class="brand-mark" aria-hidden="true">
+          <svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3.2v4.4c0 4.3-2.9 7.6-7 9-4.1-1.4-7-4.7-7-9V6.2L12 3z"/><path d="M9.3 11.8l2 2 3.4-3.6"/></svg>
+        </span>
+        CLOUDCAITBA
+      </a>
+      <span class="client-name">CLUB TENIS BADALONA</span>
+      <div id="app-header-nav"></div>
+      <noscript><span style="color: #c3d2e6; font-size: 14px;">Active JavaScript para usar el panel.</span></noscript>
+    </div>
+  </header>
+
+  <!-- ============ CONTENIDO ============ -->
+  <main class="app-main" id="contenido">
+
+    <div class="page-title-row">
+      <h1>Calendario de festivos</h1>
+      <span class="breadcrumb">Accesos <span aria-hidden="true">›</span> <strong>Calendario de festivos</strong></span>
+    </div>
+
+    <!-- Sidebar (árbol generado por app-shell.js) -->
+    <aside class="sidebar-card" id="app-sidebar" aria-label="Accesos de la instalación"></aside>
+
+    <!-- Columna principal -->
+    <div class="main-col">
+      <section class="page-card" aria-label="Calendario de festivos">
+        <div class="page-card-head">
+          <h2>Calendario de festivos</h2>
+          <span class="spacer"></span>
+          <div class="cal-year-bar">
+            <button class="crud-btn icon-only" type="button" id="cal-prev" aria-label="Año anterior"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg></button>
+            <span class="year" id="cal-year">2026</span>
+            <button class="crud-btn icon-only" type="button" id="cal-next" aria-label="Año siguiente"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg></button>
+            <button class="crud-btn" type="button" data-demo="Programación múltiple de festivos (rangos, repeticiones): disponible en la aplicación real."><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 3a2.85 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5Z"/></svg> Prog. múltiple</button>
+          </div>
+        </div>
+        <div class="page-card-body">
+          <p class="cal-legend" style="margin: 0 0 16px;">
+            <span><span class="swatch"></span>Día festivo — pulse un día para marcarlo o desmarcarlo.</span>
+          </p>
+          <div class="cal-grid" id="cal-grid"></div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <script src="assets/js/app-shell.js"></script>
+  <script>
+  /* Calendario de festivos (demo): genera los 12 meses del año y permite
+     marcar/desmarcar días. En producción se sincroniza con el back-end. */
+  (function () {
+    'use strict';
+    var MESES = ['Enero','Febrero','Marzo','Abril','Mayo','Junio','Julio','Agosto','Septiembre','Octubre','Noviembre','Diciembre'];
+    var anyo = 2026;
+    var festivos = { 2026: ['1-1', '6-1', '10-4', '1-5', '24-6', '15-8', '11-9', '12-10', '25-12', '26-12'] };
+
+    function render() {
+      document.getElementById('cal-year').textContent = anyo;
+      var marcados = festivos[anyo] || (festivos[anyo] = []);
+      var html = '';
+      for (var m = 0; m < 12; m++) {
+        var primero = new Date(anyo, m, 1);
+        var diasMes = new Date(anyo, m + 1, 0).getDate();
+        var offset = (primero.getDay() + 6) % 7; /* lunes = 0 */
+        html += '<div class="cal-month"><h3>' + MESES[m] + ' ' + anyo + '</h3><table><thead><tr>' +
+          ['lu','ma','mi','ju','vi','sa','do'].map(function (d) { return '<th>' + d + '</th>'; }).join('') +
+          '</tr></thead><tbody><tr>';
+        var celda = 0;
+        for (var i = 0; i < offset; i++) { html += '<td></td>'; celda++; }
+        for (var dia = 1; dia <= diasMes; dia++) {
+          if (celda === 7) { html += '</tr><tr>'; celda = 0; }
+          var clave = dia + '-' + (m + 1);
+          var esFestivo = marcados.indexOf(clave) !== -1;
+          var esFinde = celda >= 5;
+          html += '<td><button type="button" data-dia="' + clave + '" class="' +
+            (esFestivo ? 'festivo ' : '') + (esFinde ? 'finde' : '') + '" aria-pressed="' + esFestivo + '" aria-label="' +
+            dia + ' de ' + MESES[m].toLowerCase() + (esFestivo ? ', festivo' : '') + '">' + dia + '</button></td>';
+          celda++;
+        }
+        while (celda < 7) { html += '<td></td>'; celda++; }
+        html += '</tr></tbody></table></div>';
+      }
+      document.getElementById('cal-grid').innerHTML = html;
+    }
+
+    document.getElementById('cal-grid').addEventListener('click', function (event) {
+      var btn = event.target.closest('button[data-dia]');
+      if (!btn) { return; }
+      var lista = festivos[anyo];
+      var clave = btn.getAttribute('data-dia');
+      var idx = lista.indexOf(clave);
+      if (idx === -1) { lista.push(clave); } else { lista.splice(idx, 1); }
+      btn.classList.toggle('festivo', idx === -1);
+      btn.setAttribute('aria-pressed', String(idx === -1));
+    });
+
+    document.getElementById('cal-prev').addEventListener('click', function () { anyo--; render(); });
+    document.getElementById('cal-next').addEventListener('click', function () { anyo++; render(); });
+    render();
+  })();
+  </script>
+</body>
+</html>

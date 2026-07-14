@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Abonados — CLOUDCAITBA</title>
+  <meta name="robots" content="noindex">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/main.css">
+  <link rel="stylesheet" href="assets/css/app.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%230a2240'/%3E%3Cpath d='M12 5.5l5.5 2.6v3.4c0 3.4-2.3 5.9-5.5 7-3.2-1.1-5.5-3.6-5.5-7V8.1L12 5.5z' fill='none' stroke='white' stroke-width='1.7' stroke-linejoin='round'/%3E%3Cpath d='M9.7 12.2l1.7 1.7 3-3.2' fill='none' stroke='white' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+</head>
+<body class="app-body" data-page="abonados">
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <!-- ============ CABECERA (menús generados por app-shell.js) ============ -->
+  <header class="app-header">
+    <div class="inner">
+      <a class="brand" href="accesos.html" aria-label="CLOUDCAITBA — Panel">
+        <span class="brand-mark" aria-hidden="true">
+          <svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3.2v4.4c0 4.3-2.9 7.6-7 9-4.1-1.4-7-4.7-7-9V6.2L12 3z"/><path d="M9.3 11.8l2 2 3.4-3.6"/></svg>
+        </span>
+        CLOUDCAITBA
+      </a>
+      <span class="client-name">CLUB TENIS BADALONA</span>
+      <div id="app-header-nav"></div>
+      <noscript><span style="color: #c3d2e6; font-size: 14px;">Active JavaScript para usar el panel.</span></noscript>
+    </div>
+  </header>
+
+  <!-- ============ CONTENIDO ============ -->
+  <main class="app-main" id="contenido">
+
+    <div class="page-title-row">
+      <h1>Abonados</h1>
+      <span class="breadcrumb">Archivo <span aria-hidden="true">›</span> <strong>Abonados</strong></span>
+    </div>
+
+    <!-- Sidebar (árbol generado por app-shell.js) -->
+    <aside class="sidebar-card" id="app-sidebar" aria-label="Accesos de la instalación"></aside>
+
+    <!-- Columna principal -->
+    <div class="main-col">
+      <section class="page-card" data-tabs aria-label="Ficha y tabla">
+        <div class="tabs" role="tablist" aria-label="Vista">
+          <button role="tab" type="button" id="abo-tab-ficha" aria-controls="abo-panel-ficha" aria-selected="true">Ficha</button>
+          <button role="tab" type="button" id="abo-tab-tabla" aria-controls="abo-panel-tabla" aria-selected="false">Tabla</button>
+        </div>
+        <div id="abo-panel-ficha" role="tabpanel" aria-labelledby="abo-tab-ficha">
+        <div class="crud-bar">
+          <div class="crud-group" role="group" aria-label="Navegar entre registros">
+            <button class="crud-btn icon-only" type="button" data-demo="Navegación entre registros: funciona con los datos de la aplicación real." aria-label="Primer registro"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m11 17-5-5 5-5M18 17l-5-5 5-5"/></svg></button>
+            <button class="crud-btn icon-only" type="button" data-demo="Navegación entre registros: funciona con los datos de la aplicación real." aria-label="Registro anterior"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg></button>
+            <button class="crud-btn icon-only" type="button" data-demo="Navegación entre registros: funciona con los datos de la aplicación real." aria-label="Registro siguiente"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg></button>
+            <button class="crud-btn icon-only" type="button" data-demo="Navegación entre registros: funciona con los datos de la aplicación real." aria-label="Último registro"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m13 17 5-5-5-5M6 17l5-5-5-5"/></svg></button>
+          </div>
+          <button class="crud-btn primary" type="button" data-demo="Crear un registro nuevo: disponible en la aplicación real."><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg> Nuevo</button>
+          <button class="crud-btn" type="button" data-demo="Edición de la ficha: disponible en la aplicación real."><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 3a2.85 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5Z"/></svg> Editar</button>
+          <button class="crud-btn" type="button" disabled title="Se activa al editar"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Grabar</button>
+          <button class="crud-btn" type="button" disabled title="Se activa al editar"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg> Cancelar</button>
+          <button class="crud-btn danger" type="button" data-demo="Borrado de registros: disponible en la aplicación real."><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6"/></svg> Borrar</button>
+          <button class="crud-btn" type="button" data-demo="Búsqueda de registros: disponible en la aplicación real."><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg> Buscar</button>
+          <button class="crud-btn" type="button" data-demo="Impresión de la ficha: disponible en la aplicación real."><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9V2h12v7"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><path d="M6 14h12v8H6z"/></svg> Imprimir</button>
+          <span class="crud-count">Registro <strong>1 de 1.573</strong></span>
+        </div>
+        <div class="page-card-body">
+          <div class="ficha-grid">
+          <div class="field">
+            <label for="f-codigo">Código</label>
+            <input class="input" type="text" id="f-codigo" value="170214" readonly>
+          </div>
+          <div class="field">
+            <label for="s-activo">Activo</label>
+            <select class="select select-ok" id="s-activo"><option selected>SI</option><option>NO</option></select>
+          </div>
+          <div class="field full">
+            <label for="f-nombre-alias">Nombre (alias) <span aria-hidden="true" class="req">*</span></label>
+            <input class="input" type="text" id="f-nombre-alias" value="MARTA SERRA VIDAL">
+          </div>
+          <div class="field full">
+            <label for="s-empresa">Empresa <span aria-hidden="true" class="req">*</span></label>
+            <select class="select" id="s-empresa"><option selected>CLUB TENIS BADALONA</option><option>EMPRESA DEMO, S.L.</option></select>
+          </div>
+          </div>
+
+          <div class="foto-box">
+            <span class="foto" aria-label="Fotografía del abonado (sin foto)"><svg aria-hidden="true" width="42" height="42" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></span>
+            <div class="acciones">
+              <button class="crud-btn" type="button" data-demo="Subida de fotografía: disponible en la aplicación real.">Subir foto</button>
+              <button class="crud-btn danger" type="button" data-demo="Eliminar la fotografía: disponible en la aplicación real.">Quitar</button>
+            </div>
+          </div>
+
+          <div data-tabs>
+          <div class="subtabs" role="tablist" aria-label="Apartados de la ficha">
+            <button role="tab" type="button" id="abo-st-datos" aria-controls="abo-sp-datos" aria-selected="true">Datos</button>
+            <button role="tab" type="button" id="abo-st-accesos" aria-controls="abo-sp-accesos" aria-selected="false">Accesos</button>
+            <button role="tab" type="button" id="abo-st-soportes" aria-controls="abo-sp-soportes" aria-selected="false">Soportes</button>
+            <button role="tab" type="button" id="abo-st-parking" aria-controls="abo-sp-parking" aria-selected="false">Parking</button>
+            <button role="tab" type="button" id="abo-st-onekey" aria-controls="abo-sp-onekey" aria-selected="false">OneKey</button>
+            <button role="tab" type="button" id="abo-st-webopen" aria-controls="abo-sp-webopen" aria-selected="false">WebOpen</button>
+            <button role="tab" type="button" id="abo-st-imprimir" aria-controls="abo-sp-imprimir" aria-selected="false">Imprimir</button>
+            <button role="tab" type="button" id="abo-st-observaciones" aria-controls="abo-sp-observaciones" aria-selected="false">Observaciones</button>
+            <button role="tab" type="button" id="abo-st-movimientos" aria-controls="abo-sp-movimientos" aria-selected="false">Movimientos</button>
+          </div>
+          <div id="abo-sp-datos" role="tabpanel" aria-labelledby="abo-st-datos">
+            <div class="ficha-grid">
+          <div class="field">
+            <label for="f-email">Email</label>
+            <input class="input" type="email" id="f-email" value="marta.serra@ejemplo.demo">
+          </div>
+          <div class="field">
+            <label for="f-codigo-socio">Código socio</label>
+            <input class="input" type="text" id="f-codigo-socio" value="86012">
+          </div>
+          <div class="field">
+            <label for="f-deuda">Deuda</label>
+            <input class="input" type="text" id="f-deuda" value="">
+            <p class="hint">Si tiene deuda pendiente, el acceso puede denegarse según la configuración.</p>
+          </div>
+            </div>
+          </div>
+          <div id="abo-sp-accesos" role="tabpanel" aria-labelledby="abo-st-accesos" hidden>
+            <div class="ficha-grid">
+          <div class="field">
+            <label for="s-tipo-de-acceso">Tipo de acceso</label>
+            <select class="select" id="s-tipo-de-acceso"><option selected>Definir para este abonado</option><option>Heredar de la empresa</option></select>
+          </div>
+          <div class="field">
+            <label for="s-perfil-de-accesos">Perfil de accesos</label>
+            <select class="select" id="s-perfil-de-accesos"><option selected>ENTRADA PISCINA</option><option>ACCESOS PISTA</option><option>ACTIVIDADES DIRIGIDAS</option><option>ACCESO ACOMPAÑANTE</option></select>
+          </div>
+          <div class="field">
+            <label for="f-fecha-desde">Fecha desde</label>
+            <input class="input" type="date" id="f-fecha-desde" value="2025-11-12">
+          </div>
+          <div class="field">
+            <label for="f-fecha-hasta">Fecha hasta</label>
+            <input class="input" type="date" id="f-fecha-hasta" value="2050-02-15">
+          </div>
+          <div class="field full">
+            <label for="s-detalles-del-perfil">Detalles del perfil</label>
+            <select class="select" id="s-detalles-del-perfil"><option selected>Heredar del perfil de accesos</option><option>Personalizar para este abonado</option></select>
+          </div>
+            </div>
+          </div>
+          <div id="abo-sp-soportes" role="tabpanel" aria-labelledby="abo-st-soportes" hidden>
+            <p class="hint" style="margin: 0 0 12px;">Medios con los que el abonado puede identificarse en los accesos.</p>
+            <details class="auth-steps" open>
+              <summary><strong>Matrícula</strong></summary>
+              <div class="ficha-grid" style="padding: 0 16px 16px;">
+                <div class="field"><label for="abo-mat1">Matrícula 1</label><input class="input" type="text" id="abo-mat1" value="1234 KLM"></div>
+                <div class="field"><label for="abo-mat2">Matrícula 2</label><input class="input" type="text" id="abo-mat2"></div>
+              </div>
+            </details>
+            <details class="auth-steps">
+              <summary><strong>Rfid UHF</strong></summary>
+              <div class="ficha-grid" style="padding: 0 16px 16px;">
+                <div class="field"><label for="abo-uhf">Tag UHF</label><input class="input" type="text" id="abo-uhf"></div>
+              </div>
+            </details>
+            <details class="auth-steps">
+              <summary><strong>Rfid HF/LF</strong></summary>
+              <div class="ficha-grid" style="padding: 0 16px 16px;">
+                <div class="field"><label for="abo-hf">Tag HF/LF</label><input class="input" type="text" id="abo-hf" value="439A83E5"></div>
+              </div>
+            </details>
+            <details class="auth-steps">
+              <summary><strong>QR</strong></summary>
+              <div class="ficha-grid" style="padding: 0 16px 16px;">
+                <div class="field"><label for="abo-qr">Código QR</label><input class="input" type="text" id="abo-qr" value="QR172927"></div>
+              </div>
+            </details>
+            <details class="auth-steps">
+              <summary><strong>PIN</strong></summary>
+              <div class="ficha-grid" style="padding: 0 16px 16px;">
+                <div class="field"><label for="abo-pin">PIN de teclado</label><input class="input" type="text" id="abo-pin"></div>
+              </div>
+            </details>
+          </div>
+          <div id="abo-sp-parking" role="tabpanel" aria-labelledby="abo-st-parking" hidden>
+            <div class="ficha-grid">
+          <div class="field">
+            <label for="s-contabilizar-aforo">Contabilizar aforo</label>
+            <select class="select" id="s-contabilizar-aforo"><option selected>Por defecto</option><option>Sí</option><option>No</option></select>
+          </div>
+          <div class="field">
+            <label for="f-max.-vehiculos-presentes">Máx. vehículos presentes</label>
+            <input class="input" type="number" id="f-max.-vehiculos-presentes" value="0">
+          </div>
+            </div>
+            <button class="crud-btn" type="button" data-demo="Reinicia el contador antipassback del abonado en la aplicación real.">Inicializar antipassback / vehículos presentes</button>
+          </div>
+          <div id="abo-sp-onekey" role="tabpanel" aria-labelledby="abo-st-onekey" hidden>
+            <div class="ficha-grid">
+          <div class="field">
+            <label for="s-habilitar">Habilitar</label>
+            <select class="select" id="s-habilitar"><option selected>No</option><option>Sí</option></select>
+          </div>
+          <div class="field">
+            <label for="f-estado-del-registro">Estado del registro</label>
+            <input class="input" type="text" id="f-estado-del-registro" value="No está registrado" readonly>
+          </div>
+          <div class="field">
+            <label for="f-movil-registrado">Móvil registrado</label>
+            <input class="input" type="text" id="f-movil-registrado" value="" readonly>
+          </div>
+          <div class="field">
+            <label for="f-movil-de-referencia">Móvil de referencia</label>
+            <input class="input" type="text" id="f-movil-de-referencia" value="">
+          </div>
+          <div class="field">
+            <label for="f-caducidad-del-codigo-horas">Caducidad del código (horas)</label>
+            <input class="input" type="number" id="f-caducidad-del-codigo-horas" value="24">
+          </div>
+          <div class="field">
+            <label for="f-caducidad-del-registro">Caducidad del registro</label>
+            <input class="input" type="text" id="f-caducidad-del-registro" value="" readonly>
+          </div>
+            </div>
+            <button class="crud-btn" type="button" data-demo="Genera un código de registro OneKey en la aplicación real.">Obtener código de registro</button>
+          </div>
+          <div id="abo-sp-webopen" role="tabpanel" aria-labelledby="abo-st-webopen" hidden>
+            <div class="ficha-grid">
+          <div class="field">
+            <label for="s-acceso-a-webopen">Acceso a WebOpen</label>
+            <select class="select" id="s-acceso-a-webopen"><option selected>No</option><option>Sí</option></select>
+          </div>
+          <div class="field">
+            <label for="f-usuario">Usuario</label>
+            <input class="input" type="text" id="f-usuario" value="MARTA SERRA">
+          </div>
+            </div>
+            <button class="crud-btn" type="button" data-demo="Envía al abonado un correo con sus datos de acceso (aplicación real).">Enviar email de acceso</button>
+            <p class="hint" style="margin-top: 14px;">Accesos directos y QR dinámico del abonado se gestionan aquí en la aplicación real.</p>
+          </div>
+          <div id="abo-sp-imprimir" role="tabpanel" aria-labelledby="abo-st-imprimir" hidden>
+            <div class="ficha-grid">
+          <div class="field">
+            <label for="s-plantilla-de-tarjeta">Plantilla de tarjeta</label>
+            <select class="select" id="s-plantilla-de-tarjeta"><option selected>— Seleccione una plantilla —</option><option>Tarjeta abonado estándar</option><option>Tarjeta cortesía</option></select>
+          </div>
+            </div>
+            <button class="crud-btn" type="button" data-demo="Imprime la tarjeta del abonado con la plantilla elegida (aplicación real)."><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9V2h12v7"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><path d="M6 14h12v8H6z"/></svg> Imprimir tarjeta</button>
+          </div>
+          <div id="abo-sp-observaciones" role="tabpanel" aria-labelledby="abo-st-observaciones" hidden>
+            <div class="field full">
+              <label for="abo-obs">Observaciones internas</label>
+              <textarea class="textarea" id="abo-obs">Tel. de contacto: 600 000 000 (ficticio)</textarea>
+            </div>
+          </div>
+          <div id="abo-sp-movimientos" role="tabpanel" aria-labelledby="abo-st-movimientos" hidden>
+            <p class="hint" style="margin: 0 0 12px;">Movimientos de este abonado en el periodo seleccionado.</p>
+            <div class="report-filters">
+          <div class="field">
+            <label for="f-desde">Desde</label>
+            <input class="input" type="datetime-local" id="f-desde" value="2026-07-14T00:00">
+          </div>
+          <div class="field">
+            <label for="f-hasta">Hasta</label>
+            <input class="input" type="datetime-local" id="f-hasta" value="2026-07-14T23:59">
+          </div>
+            </div>
+          <div class="report-actions">
+            <button class="crud-btn primary" type="button" data-demo="El filtrado consulta los datos de la aplicación real; abajo se muestra un ejemplo."><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"/></svg> Filtrar</button>
+            <button class="crud-btn" type="button" data-demo="Impresión del informe: disponible en la aplicación real."><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9V2h12v7"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><path d="M6 14h12v8H6z"/></svg> Imprimir</button>
+            <button class="crud-btn" type="button" data-demo="Exportación a Excel: disponible en la aplicación real."><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg> Excel</button>
+          </div>
+            <table class="data-table" style="margin-top: 16px; min-width: 0;">
+              <thead><tr><th>Fecha</th><th>Dispositivo</th><th>Medio</th><th>Resultado</th></tr></thead>
+              <tbody>
+                <tr><td class="mono">13/07/26 19:59</td><td>Salida piscina</td><td class="mono">QR172927</td><td><span class="badge-si">Permitido</span></td></tr>
+                <tr><td class="mono">13/07/26 17:02</td><td>Entrada piscina</td><td class="mono">QR172927</td><td><span class="badge-si">Permitido</span></td></tr>
+                <tr><td class="mono">12/07/26 10:44</td><td>Puerta blanca — Entrada</td><td class="mono">QR172927</td><td><span class="badge-si">Permitido</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+          </div>
+        </div>
+        </div>
+        <div id="abo-panel-tabla" role="tabpanel" aria-labelledby="abo-tab-tabla" hidden>
+          <div class="feed-filters" style="border-bottom: 1px solid var(--gray-100);">
+            <select class="select" aria-label="Filtro rápido"><option>Todos</option><option>Solo activos</option><option>Solo inactivos</option></select>
+            <button class="crud-btn" type="button" data-demo="El filtrado consulta los datos de la aplicación real."><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"/></svg> Filtrar</button>
+            <button class="crud-btn" type="button" data-demo="Impresión del listado: disponible en la aplicación real."><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9V2h12v7"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><path d="M6 14h12v8H6z"/></svg> Imprimir</button>
+            <button class="crud-btn" type="button" data-demo="Exportación a Excel: disponible en la aplicación real."><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg> Excel</button>
+            <button class="crud-btn" type="button" data-demo="Configuración de columnas visibles: disponible en la aplicación real."><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 1v3M12 20v3M4.22 4.22l2.12 2.12M17.66 17.66l2.12 2.12M1 12h3M20 12h3M4.22 19.78l2.12-2.12M17.66 6.34l2.12-2.12"/></svg> Configurar</button>
+          </div>
+          <div class="feed-scroll">
+            <table class="data-table">
+              <thead>
+                <tr><th>Código</th><th>Nombre</th><th>Código socio</th><th>Activo</th><th>Email</th><th>Tag HF/LF</th><th>QR</th></tr>
+              </thead>
+              <tbody>
+                <tr><td class="mono">170214</td><td><strong>MARTA SERRA VIDAL</strong></td><td class="mono">86012</td><td><span class="badge-si">SÍ</span></td><td>marta.serra@ejemplo.demo</td><td class="mono"></td><td class="mono">QR172927</td></tr>
+                <tr><td class="mono">170221</td><td><strong>JORDI PONS RIBAS</strong></td><td class="mono">86002</td><td><span class="badge-si">SÍ</span></td><td>jordi.pons@ejemplo.demo</td><td class="mono"></td><td class="mono">QR172704</td></tr>
+                <tr><td class="mono">170228</td><td><strong>LUCÍA AMENGUAL MAS</strong></td><td class="mono">85002</td><td><span class="badge-si">SÍ</span></td><td>lucia.amengual@ejemplo.demo</td><td class="mono">439A83E5</td><td class="mono">QR171502</td></tr>
+                <tr><td class="mono">170235</td><td><strong>MIQUEL TORRES NADAL</strong></td><td class="mono">85000</td><td><span class="badge-si">SÍ</span></td><td>miquel.torres@ejemplo.demo</td><td class="mono"></td><td class="mono"></td></tr>
+                <tr><td class="mono">170242</td><td><strong>PAU FERRER COLOM</strong></td><td class="mono">84431</td><td><span class="badge-no">NO</span></td><td>pau.ferrer@ejemplo.demo</td><td class="mono">90462E2B</td><td class="mono">QR170218</td></tr>
+                <tr><td class="mono">170249</td><td><strong>AINA BOSCH TERRASSA</strong></td><td class="mono">84429</td><td><span class="badge-si">SÍ</span></td><td>aina.bosch@ejemplo.demo</td><td class="mono"></td><td class="mono">QR169844</td></tr>
+              </tbody>
+            </table>
+            <p class="hint" style="padding: 12px 20px;">Muestra de 6 de 1.573 registros (datos ficticios). La tabla real se filtra, pagina y exporta.</p>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <script src="assets/js/app-shell.js"></script>
+</body>
+</html>

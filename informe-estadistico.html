@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Informe estadístico — CLOUDCAITBA</title>
+  <meta name="robots" content="noindex">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/main.css">
+  <link rel="stylesheet" href="assets/css/app.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%230a2240'/%3E%3Cpath d='M12 5.5l5.5 2.6v3.4c0 3.4-2.3 5.9-5.5 7-3.2-1.1-5.5-3.6-5.5-7V8.1L12 5.5z' fill='none' stroke='white' stroke-width='1.7' stroke-linejoin='round'/%3E%3Cpath d='M9.7 12.2l1.7 1.7 3-3.2' fill='none' stroke='white' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+</head>
+<body class="app-body" data-page="informe-estadistico">
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <!-- ============ CABECERA (menús generados por app-shell.js) ============ -->
+  <header class="app-header">
+    <div class="inner">
+      <a class="brand" href="accesos.html" aria-label="CLOUDCAITBA — Panel">
+        <span class="brand-mark" aria-hidden="true">
+          <svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3.2v4.4c0 4.3-2.9 7.6-7 9-4.1-1.4-7-4.7-7-9V6.2L12 3z"/><path d="M9.3 11.8l2 2 3.4-3.6"/></svg>
+        </span>
+        CLOUDCAITBA
+      </a>
+      <span class="client-name">CLUB TENIS BADALONA</span>
+      <div id="app-header-nav"></div>
+      <noscript><span style="color: #c3d2e6; font-size: 14px;">Active JavaScript para usar el panel.</span></noscript>
+    </div>
+  </header>
+
+  <!-- ============ CONTENIDO ============ -->
+  <main class="app-main" id="contenido">
+
+    <div class="page-title-row">
+      <h1>Informe estadístico</h1>
+      <span class="breadcrumb">Accesos <span aria-hidden="true">›</span> <strong>Informe estadístico</strong></span>
+    </div>
+
+    <!-- Sidebar (árbol generado por app-shell.js) -->
+    <aside class="sidebar-card" id="app-sidebar" aria-label="Accesos de la instalación"></aside>
+
+    <!-- Columna principal -->
+    <div class="main-col">
+      <section class="page-card" aria-label="Informe estadístico">
+        <div class="page-card-head">
+          <h2>Informe estadístico</h2>
+        </div>
+        <div class="page-card-body">
+          <p class="hint" style="margin: 0 0 16px;">Número de accesos por tramo horario y grupo. Útil para conocer las horas punta de la instalación.</p>
+          <div class="report-filters">
+          <div class="field">
+            <label for="f-desde">Desde</label>
+            <input class="input" type="date" id="f-desde" value="2026-07-14">
+          </div>
+          <div class="field">
+            <label for="f-hasta">Hasta</label>
+            <input class="input" type="date" id="f-hasta" value="2026-07-14">
+          </div>
+          <div class="field">
+            <label for="s-numero-de-tramos">Número de tramos</label>
+            <select class="select" id="s-numero-de-tramos"><option>2</option><option selected>3</option><option>4</option></select>
+          </div>
+          </div>
+          <fieldset style="border: 0; padding: 0; margin: 0 0 8px;">
+            <legend style="font-size: var(--text-base); font-weight: 600; color: var(--gray-700); margin-bottom: 6px;">Grupos de acceso</legend>
+            <label class="checkbox-row checkbox-row--center" style="margin-bottom: 6px;"><input type="checkbox" checked> Accesos peatonales</label>
+            <label class="checkbox-row checkbox-row--center"><input type="checkbox" checked> Piscina</label>
+          </fieldset>
+          <div class="report-filters" style="margin-top: 10px;">
+          <div class="field">
+            <label for="f-tramo-1-—-desde">Tramo 1 — desde</label>
+            <input class="input" type="time" id="f-tramo-1-—-desde" value="00:00">
+          </div>
+          <div class="field">
+            <label for="f-tramo-1-—-hasta">Tramo 1 — hasta</label>
+            <input class="input" type="time" id="f-tramo-1-—-hasta" value="07:59">
+          </div>
+          <div class="field">
+            <label for="f-tramo-2-—-desde">Tramo 2 — desde</label>
+            <input class="input" type="time" id="f-tramo-2-—-desde" value="08:00">
+          </div>
+          <div class="field">
+            <label for="f-tramo-2-—-hasta">Tramo 2 — hasta</label>
+            <input class="input" type="time" id="f-tramo-2-—-hasta" value="15:59">
+          </div>
+          <div class="field">
+            <label for="f-tramo-3-—-desde">Tramo 3 — desde</label>
+            <input class="input" type="time" id="f-tramo-3-—-desde" value="16:00">
+          </div>
+          <div class="field">
+            <label for="f-tramo-3-—-hasta">Tramo 3 — hasta</label>
+            <input class="input" type="time" id="f-tramo-3-—-hasta" value="23:59">
+          </div>
+          </div>
+          <div class="report-actions">
+            <button class="crud-btn primary" type="button" data-demo="El filtrado consulta los datos de la aplicación real; abajo se muestra un ejemplo."><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"/></svg> Filtrar</button>
+            <button class="crud-btn" type="button" data-demo="Impresión del informe: disponible en la aplicación real."><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9V2h12v7"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><path d="M6 14h12v8H6z"/></svg> Imprimir</button>
+            <button class="crud-btn" type="button" data-demo="Exportación a Excel: disponible en la aplicación real."><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg> Excel</button>
+          </div>
+        </div>
+        <div class="feed-scroll">
+          <table class="data-table">
+            <thead><tr><th>Tramo horario</th><th>Accesos peatonales</th><th>Piscina</th><th>Total</th><th style="width: 160px;"><span class="visually-hidden">Proporción</span></th></tr></thead>
+            <tbody>
+              <tr><td class="mono">00:00 – 07:59</td><td class="num">4</td><td class="num">0</td><td class="num"><strong>4</strong></td><td><div style="height: 8px; border-radius: 4px; background: var(--gray-100); min-width: 120px;"><div style="width: 4%; height: 100%; border-radius: 4px; background: var(--brand-700);"></div></div></td></tr>
+              <tr><td class="mono">08:00 – 15:59</td><td class="num">57</td><td class="num">64</td><td class="num"><strong>121</strong></td><td><div style="height: 8px; border-radius: 4px; background: var(--gray-100); min-width: 120px;"><div style="width: 100%; height: 100%; border-radius: 4px; background: var(--brand-700);"></div></div></td></tr>
+              <tr><td class="mono">16:00 – 23:59</td><td class="num">38</td><td class="num">51</td><td class="num"><strong>89</strong></td><td><div style="height: 8px; border-radius: 4px; background: var(--gray-100); min-width: 120px;"><div style="width: 74%; height: 100%; border-radius: 4px; background: var(--brand-700);"></div></div></td></tr>
+            </tbody>
+          </table>
+          <p class="hint" style="padding: 12px 20px;">Resultados de ejemplo con datos ficticios.</p>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <script src="assets/js/app-shell.js"></script>
+</body>
+</html>
